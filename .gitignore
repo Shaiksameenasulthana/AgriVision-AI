@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# Datasets
+dataset/
+datasets/
+
+# Trained models and generated artifacts
+artifacts/
+*.keras
+*.h5
+*.weights.h5
+
+# Generated reports
+reports/*.png
+reports/*.json
+
+# Uploaded user files
+uploads/*
+!uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
