@@ -1,3 +1,4 @@
+
 # AgriVision AI — Plant Leaf Disease Detection
 
 An upgraded, portfolio-oriented version of the original CNN leaf-disease project. It preserves the original project and dataset while adding a reproducible training pipeline, transfer learning, evaluation reports, Grad-CAM explainability, a FastAPI inference service, SQLite prediction history, tests, and Docker support.
@@ -159,3 +160,4 @@ Train on the host first so `artifacts/best_model.keras` and `artifacts/class_nam
 ## Original project
 
 Original scripts and model files are retained under `legacy/`. They are included for learning/reference and are not part of the new application runtime.
+
